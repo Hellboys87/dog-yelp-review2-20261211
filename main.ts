@@ -1,16 +1,17 @@
 // Your Dog's One-Line Yelp Review of Living With You
 //
 // The joke is built like a real Yelp review from a long-suffering
-// roommate: a middling star rating up front, then the complaint.
-// The blanket-hogging and vacuum-grade snoring set up a dog who
-// clearly has grounds to move out.
+// tenant: a two-star rating up front, then the complaint. Calling
+// the owner "Landlord" frames the whole household as a bad rental.
 //
-// The turn is the exact household detail: every Friday, precisely
-// one fry gets "accidentally" dropped. That single, suspiciously
-// regular fry is the bribe that keeps the reviewer loyal, and
-// "this good boy renews" lands the lease joke in dog voice.
+// The sharpest grievance is the hypocrisy a dog would actually
+// notice: locked out of the bathroom, yet followed outside by a
+// man carrying a bag, ready to applaud a poop. The stolen couch
+// cushion adds a second, petty, very specific household crime.
 //
-// One line, pinned to one household, no generic kibble grumbling.
+// The turn is the bribe: the 2 a.m. fridge-cheese tax. It is the
+// only thing stopping the reviewer from reporting the landlord
+// to the squirrels — the highest authority a dog recognises.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
@@ -18,7 +19,7 @@ import { dirname } from "node:path";
 const outputPath = "/output/entry.txt";
 
 const line =
-  "★★★☆☆ He hogs the whole blanket, snores like a broken vacuum, and still calls it 'our' bed — but every Friday he 'accidentally' drops exactly one fry, so this good boy renews the lease.";
+  "★★☆☆☆ Landlord locks me out of the bathroom, follows me outside with a bag to applaud my poop, and hogs my couch cushion; only the 2 a.m. fridge-cheese tax stops me reporting him to the squirrels.";
 
 // Guard the competition rules before writing anything:
 // the entry must be a single line of at most 199 characters.
