@@ -18,7 +18,7 @@ import { dirname } from "node:path";
 const outputPath = "/output/entry.txt";
 
 const line =
-  "★★★☆☆ He hogs the whole blanket, snores like a broken vacuum, and still calls it 'our' bed — but every Friday he 'accidentally' drops exactly one fry, so this good boy renews.";
+  "★★★☆☆ He hogs the whole blanket, snores like a broken vacuum, and still calls it 'our' bed — but every Friday he 'accidentally' drops exactly one fry, so this good boy renews the lease.";
 
 // Guard the competition rules before writing anything:
 // the entry must be a single line of at most 199 characters.
